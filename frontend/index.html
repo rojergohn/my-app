@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow | Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div>
+        <p class="eyebrow">PERSONAL WORKSPACE</p>
+        <h1>TaskFlow</h1>
+        <p class="subtitle">Keep your work moving, one task at a time.</p>
+      </div>
+      <span class="status"><i></i> All systems ready</span>
+    </header>
+
+    <section class="panel">
+      <h2>Add a task</h2>
+      <form id="task-form">
+        <input id="task-title" type="text" placeholder="What needs to get done?" maxlength="200" required>
+        <button type="submit">Add task <span>+</span></button>
+      </form>
+      <p id="message" role="status"></p>
+    </section>
+
+    <section class="tasks-section">
+      <div class="section-heading">
+        <div><h2>Your tasks</h2><p>Tasks are saved in the database.</p></div>
+        <span id="task-count" class="count">0 tasks</span>
+      </div>
+      <div id="task-list" class="task-list">
+        <p class="empty">Loading tasks...</p>
+      </div>
+    </section>
+    <footer>TaskFlow · A simple three-tier application</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
